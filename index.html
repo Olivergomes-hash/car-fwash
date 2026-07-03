@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Portfólio | Desenvolvedor</title>
+    <link rel="stylesheet" href="index.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">Dev<span>Portfolio</span></div>
+        <ul class="nav-links">
+            <li><a href="#home">Início</a></li>
+            <li><a href="#sobre">Sobre</a></li>
+            <li><a href="#projetos">Projetos</a></li>
+            <li><a href="#contato">Contato</a></li>
+        </ul>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Olá, eu sou um <span class="highlight">Desenvolvedor</span></h1>
+            <p>Transformando ideias complexas em interfaces elegantes e código eficiente.</p>
+            <div class="hero-buttons">
+                <a href="#projetos" class="btn primary">Ver Projetos</a>
+                <a href="#contato" class="btn secondary">Fale Comigo</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="glow"></div>
+            <!-- Imagem de placeholder abstrata para o dev -->
+            <div class="abstract-shape"></div>
+        </div>
+    </section>
+
+    <section id="projetos" class="projects">
+        <div class="section-header">
+            <h2>Meus <span>Projetos</span></h2>
+            <p>Alguns dos trabalhos recentes que desenvolvi.</p>
+        </div>
+        
+        <div class="projects-grid">
+            <!-- Projeto 1 -->
+            <div class="project-card">
+                <div class="project-img placeholder-1">
+                    <div class="overlay">
+                        <a href="#" class="view-btn"><i class="fas fa-external-link-alt"></i></a>
+                        <a href="#" class="github-btn"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <h3>E-commerce Platform</h3>
+                    <p>Uma plataforma completa de e-commerce com carrinho de compras, checkout seguro e painel administrativo.</p>
+                    <div class="tech-stack">
+                        <span>React</span>
+                        <span>Node.js</span>
+                        <span>MongoDB</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Projeto 2 -->
+            <div class="project-card">
+                <div class="project-img placeholder-2">
+                    <div class="overlay">
+                        <a href="#" class="view-btn"><i class="fas fa-external-link-alt"></i></a>
+                        <a href="#" class="github-btn"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <h3>App de Gestão Financeira</h3>
+                    <p>Aplicativo para controle de despesas pessoais com gráficos interativos e relatórios mensais.</p>
+                    <div class="tech-stack">
+                        <span>Vue.js</span>
+                        <span>Firebase</span>
+                        <span>Tailwind</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Projeto 3 -->
+            <div class="project-card">
+                <div class="project-img placeholder-3">
+                    <div class="overlay">
+                        <a href="#" class="view-btn"><i class="fas fa-external-link-alt"></i></a>
+                        <a href="#" class="github-btn"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <h3>API de Clima em Tempo Real</h3>
+                    <p>Serviço de previsão do tempo integrando múltiplas APIs de meteorologia com cache Redis.</p>
+                    <div class="tech-stack">
+                        <span>Python</span>
+                        <span>FastAPI</span>
+                        <span>Redis</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contato" class="contact">
+        <div class="contact-box">
+            <h2>Vamos trabalhar <span>juntos!</span></h2>
+            <p>Estou sempre aberto a novas oportunidades e desafios interessantes.</p>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-github"></i></a>
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fas fa-envelope"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Meu Portfólio. Todos os direitos reservados.</p>
+    </footer>
+
+    <script>
+        // Smooth scrolling e navbar scroll effect
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('.navbar');
+            if (window.scrollY > 50) {
+                nav.classList.add('scrolled');
+            } else {
+                nav.classList.remove('scrolled');
+            }
+        });
+    </script>
+</body>
+</html>
